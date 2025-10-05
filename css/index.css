@@ -1,0 +1,76 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+/* styling of bg img */
+.bg {
+    background-image: linear-gradient(rgba(0,0,0,0.9), rgba(0,0,0,0.6)), url(../img/pexels-fauxels-3182812.jpg);
+    height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+
+/* styling of nav bar */
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: darkblue;
+     width: 100%;
+    margin: auto;
+    padding: 5px 10%;
+    position: fixed;
+    top: 0;
+
+}
+
+nav ul{
+    list-style: none;
+    
+}
+
+nav ul li{
+    display: inline-block;
+    padding: 0px 20px;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+}
+
+.bgH{
+    color: yellow;
+}
+
+nav button{
+    background-color: yellow;
+    padding: 10px 10px;
+}
+
+nav button a{
+    color: darkblue;
+    font-weight: bold;
+    
+}
+/* end of nav bar styling */
+
+/* styling of bgcontent */
+.bgcontent{
+    padding: 15% 0px;
+}
+
+/* styling of bgcontent2 */
+.bgcontent2 {
+    position: absolute;
+    bottom: 0;
+    right: 10%;
+}
+
+/*styling of image in welcome page  */
+img {
+    width: 100%;   
+}

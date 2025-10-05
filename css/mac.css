@@ -1,0 +1,195 @@
+*{
+    padding: O;
+    margin: 0;
+}
+
+/* STYLING OF FIRST BAR */
+.firstbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.firstbar ul li {
+    display: inline-block;
+    
+}
+
+.firstbar a{
+    text-decoration: none;
+    color: black;
+}
+
+.title a {
+    color: darkcyan;
+    font-size: 200%;
+    font-weight: bolder;
+}
+
+.firstbarcontent1 ul li {
+    padding: 0 20px;
+}
+
+.firstbarcontent2 ul li {
+    padding: 0 20px;
+}
+
+/* styling of nav bar */
+nav{
+   position: sticky;
+   top: 0;
+}
+
+nav ul li{
+    display: inline-block;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+}
+
+nav ul li {
+    padding: 0 50px;
+}
+
+/* styling of home page */
+.home{
+    background-color: darkcyan;
+}
+
+/* styling of slide3 */
+.slide3 {
+    background-color: skyblue;
+}
+
+.slide3content{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+.slide3content img{
+    width: 90%;
+}
+
+/* styling of slide4 */
+.slide4 {
+    background-color: white;
+}
+
+.slide4content{
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+}
+
+.slide4content img{
+    width: 90%;
+}
+
+/* styling of slide5 */
+.slide5 {
+    background-color: skyblue;
+}
+
+.slide5content{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+.slide5content img{
+    width: 90%;
+}
+
+/* styling of slide6 */
+.slide6 {
+    background-color: white;
+}
+
+.slide6content{
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+}
+
+.slide6content img{
+    width: 90%;
+}
+
+/* styling of slide7 */
+.slide7 {
+    background-color: skyblue;
+}
+
+.slide7content{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+.slide7content img{
+    width: 90%;
+}
+
+/* styling of slide8 */
+.slide8 {
+    background-color: darkseagreen;
+}
+
+.slide8 img{
+    width: 5%;
+    padding-top: 10px;
+}
+
+/* styling of slide9 */
+.slide9{
+    background-color: cadetblue;
+}
+
+/* styling of secondbar */
+.secondbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.secondbar ul li {
+    display: inline-block;
+    
+}
+
+.secondbar a{
+    text-decoration: none;
+    color: black;
+}
+
+.title2 a {
+    color: darkseagreen;
+    font-size: 200%;
+    font-weight: bolder;
+}
+
+.secondbarcontent1 ul li {
+    padding: 0 20px;
+}
+
+.secondbarcontent2 ul li {
+    padding: 0 20px;
+}
+
+/* styling of slide10 */
+
+.slide10{
+    background-color: cadetblue;
+}
+
+.slide10content{
+    color: darkblue;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: first baseline;
+}
